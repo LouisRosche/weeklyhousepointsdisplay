@@ -1,0 +1,1 @@
+This repository serves as a working space to pull from DeansList API to create a live visualization for each of the 4 major houses of the Ron Clark Academy as a single-page display of both aggregated positives and negatives, serving as a leaderboard to display at school during arrival, lunch, etc.
